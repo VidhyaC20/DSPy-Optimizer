@@ -1,0 +1,21 @@
+S_No,Product_ID,Product_Name,Category,Price_INR,Material,Quality_Score,Features,Suitable_For
+1,P001,Stainless Steel Spice Box,Spice Storage,899,Stainless Steel,9,"Multiple compartments, airtight lid",Storing spices; kitchen organization
+2,P002,Brass Spice Box,Spice Storage,1299,Brass,10,"Premium finish, multiple compartments",Premium kitchen gift; storing spices
+3,P003,Mango Wood Serving Tray,Serving,1199,Mango Wood,8,"Handcrafted look, sturdy handles",Serving snacks; premium kitchen gift
+4,P004,Electric Pepper Grinder,Seasoning,999,ABS + Stainless Steel,7,"One-hand operation, adjustable grind",Grinding pepper; convenient cooking
+5,P005,Manual Lemon Squeezer,Kitchen Tool,299,Aluminium,6,"Hand press, easy cleaning",Extracting lemon juice; daily cooking
+6,P006,Bamboo Chopping Board,Cutting,699,Bamboo,8,"Large surface, juice groove",Chopping vegetables; food preparation
+7,P007,Stainless Steel Chopping Board,Cutting,899,Stainless Steel,8,"Durable, easy to sanitize",Chopping vegetables; heavy-duty cutting
+8,P008,Kitchen Colander Strainer,Kitchen Tool,449,Stainless Steel,6,"Fine holes, side handles",Washing vegetables; draining pasta
+9,P009,Wooden Spice Spoon Set,Spice Storage,399,Sheesham Wood,7,"Set of 6, smooth finish",Measuring spices; kitchen organization
+10,P010,Silver Finish Spice Box,Spice Storage,1099,Stainless Steel,9,"Decorative finish, 7 compartments",Premium spice storage; kitchen gift
+11,P011,Brass Measuring Spoon Set,Measuring,799,Brass,8,"Set of 6, engraved measurements",Measuring ingredients; premium kitchen gift
+12,P012,Wooden Rolling Pin,Baking,499,Beech Wood,7,"Smooth handles, balanced design",Rolling dough; baking
+13,P013,Silicone Spatula Set,Cooking Tool,549,Food-grade Silicone,7,"Heat resistant, set of 3",Stirring; baking; non-stick cookware
+14,P014,Oil Dispenser Bottle,Kitchen Storage,599,Glass + Stainless Steel,7,"Drip-free spout, 500 ml",Storing and dispensing cooking oil
+15,P015,Manual Vegetable Chopper,Food Preparation,749,ABS + Stainless Steel,8,"Pull cord, sharp blades",Chopping onions; vegetables
+16,P016,Electric Mini Chopper,Food Preparation,1399,ABS + Stainless Steel,9,"Electric motor, compact bowl",Quick vegetable chopping; food preparation
+17,P017,Ceramic Serving Bowl Set,Serving,999,Ceramic,9,"Set of 4, elegant design",Serving snacks; dining; kitchen gift
+18,P018,Stainless Steel Tea Strainer,Kitchen Tool,249,Stainless Steel,6,"Fine mesh, easy-clean handle",Straining tea; beverages
+19,P019,Wooden Cutlery Organizer,Kitchen Storage,899,Mango Wood,8,"Multiple sections, compact design",Organizing cutlery; kitchen storage
+20,P020,Premium Kitchen Tool Gift Set,Gift Set,1499,Stainless Steel + Wood,10,"Curated set, premium packaging",Kitchen gift; housewarming; daily cooking

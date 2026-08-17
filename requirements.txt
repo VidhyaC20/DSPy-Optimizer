@@ -1,0 +1,8 @@
+dspy-ai
+openai
+python-dotenv
+pandas
+psutil
+tiktoken
+pyson
+optuna
